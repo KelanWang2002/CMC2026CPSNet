@@ -12,7 +12,7 @@ More training scripts, full-model integration details, and additional implementa
 
 ## Dataset
 This study used publicly available data from the Canadian Institute for Cybersecurity **DataSense: CIC IIoT dataset 2025** repository at:  
-\url{https://www.unb.ca/cic/datasets/iiot-dataset-2025.html}.
+https://www.unb.ca/cic/datasets/iiot-dataset-2025.html.
 
 ## Notes
 - The provided code focuses on the *methodologically novel modules* used in CPSNet.
